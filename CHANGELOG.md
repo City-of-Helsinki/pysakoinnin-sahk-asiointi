@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.3.0](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi/compare/pysakoinnin-sahk-asiointi-v4.2.7...pysakoinnin-sahk-asiointi-v4.3.0) (2026-12-12)
+
+
+### Features
+
+* Configure DeliveryReport and Message admin views ([2269636](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi/commit/2269636a4c0244e5360e36e640fa6870374e05c8))
+* Enable Helsinki Login for Django admin ([e83c884](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi/commit/e83c88499f3a430c782e10cbde3deec71690b910))
+* Forward proxy HTTPS protocol header for admin and OIDC ([9f548d7](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi/commit/9f548d78ed7a731c1d4649fc0f16cf77363be806))
+* Register User model in Django admin ([8bb919d](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi/commit/8bb919d892b6bbd54d3555a253b60237e683a294))
+
 ## [4.2.7](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi/compare/pysakoinnin-sahk-asiointi-v4.2.6...pysakoinnin-sahk-asiointi-v4.2.7) (2026-11-23)
 
 
