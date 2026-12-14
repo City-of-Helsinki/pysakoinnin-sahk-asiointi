@@ -94,6 +94,25 @@ def test_retrieve_suomifi_read_status_marks_read(client):
 
 
 @pytest.mark.django_db
+def test_retrieve_suomifi_read_status_updates_updated_at(client, freezer):
+    freezer.move_to("2025-06-01 10:00:00+00:00")
+    report = DeliveryReport.objects.create(transaction_id="tx1", suomifi_id=99)
+
+    freezer.move_to("2025-06-03 10:00:00+00:00")
+    read_time = datetime.datetime(2025, 6, 2, 12, 0, tzinfo=datetime.timezone.utc)
+    client.get_events.return_value = (
+        [_make_event(EventType.ELECTRONIC_MESSAGE_READ, 99, read_time)],
+        "next-token",
+    )
+    call_command("retrieve_suomifi_read_status")
+
+    report.refresh_from_db()
+    assert report.updated_at == datetime.datetime(
+        2025, 6, 3, 10, 0, tzinfo=datetime.timezone.utc
+    )
+
+
+@pytest.mark.django_db
 def test_retrieve_suomifi_read_status_ignores_unknown_event_type(client):
     report = DeliveryReport.objects.create(
         transaction_id="tx1", suomifi_id=99, status=DeliveryStatus.SENT_SUOMIFI

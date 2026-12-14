@@ -2,6 +2,7 @@ import logging
 
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
+from django.utils import timezone
 from suomifi_messages.schemas import EventType
 
 from message_service.enums import DeliveryStatus
@@ -53,7 +54,11 @@ class Command(BaseCommand):
 
                 updated_count = DeliveryReport.objects.filter(
                     suomifi_id=suomifi_id
-                ).update(read_at=event.event_time, status=DeliveryStatus.READ_SUOMIFI)
+                ).update(
+                    read_at=event.event_time,
+                    status=DeliveryStatus.READ_SUOMIFI,
+                    updated_at=timezone.now(),
+                )
                 if updated_count:
                     self.stdout.write(
                         self.style.SUCCESS(
