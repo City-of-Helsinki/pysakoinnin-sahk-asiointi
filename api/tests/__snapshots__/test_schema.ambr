@@ -1231,6 +1231,23 @@
             }),
             dict({
               'in': 'query',
+              'name': 'changed_after',
+              'required': False,
+              'schema': dict({
+                'anyOf': list([
+                  dict({
+                    'format': 'date-time',
+                    'type': 'string',
+                  }),
+                  dict({
+                    'type': 'null',
+                  }),
+                ]),
+                'title': 'Changed After',
+              }),
+            }),
+            dict({
+              'in': 'query',
               'name': 'limit',
               'required': False,
               'schema': dict({

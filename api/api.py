@@ -1,9 +1,11 @@
 import copy
 import logging
+from datetime import datetime
 
 import ninja.errors
 from django.conf import settings
 from django.http import HttpRequest, HttpResponse
+from django.utils import timezone
 from ninja import Router, Schema
 from ninja.pagination import paginate
 from ninja.security import HttpBearer
@@ -201,8 +203,18 @@ def set_document_status(request, status_request: DocumentStatusRequest):
     auth=ApiKeyAuth(),
 )
 @paginate
-def get_delivery_reports(request, transaction_id: str | None = None):
+def get_delivery_reports(
+    request,
+    transaction_id: str | None = None,
+    changed_after: datetime | None = None,
+):
     qs = DeliveryReport.objects.all().order_by("pk")
     if transaction_id is not None:
         qs = qs.filter(transaction_id=transaction_id)
+    if changed_after is not None:
+        if timezone.is_naive(changed_after):
+            changed_after = timezone.make_aware(
+                changed_after, timezone.get_default_timezone()
+            )
+        qs = qs.filter(updated_at__gt=changed_after)
     return qs
