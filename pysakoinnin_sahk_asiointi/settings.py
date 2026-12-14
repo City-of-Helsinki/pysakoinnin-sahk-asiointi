@@ -44,6 +44,7 @@ env = Env(
     GDPR_API_QUERY_SCOPE=(str, "gdprquery"),
     HELUSERS_BACK_CHANNEL_LOGOUT_ENABLED=(bool, True),
     HELUSERS_PASSWORD_LOGIN_DISABLED=(bool, False),
+    NINJA_PAGINATION_MAX_LIMIT=(int, 1000),
     NOTIFIABLE_DOCUMENT_STATUSES=(
         list,
         [DocumentStatusEnum.received.name, DocumentStatusEnum.resolvedViaEService.name],
@@ -395,6 +396,9 @@ RESILIENT_LOGGER = {
     "submit_unsent_entries": True,
     "clear_sent_entries": True,
 }
+
+# Maximum number of rows returned per page by Django Ninja pagination
+NINJA_PAGINATION_MAX_LIMIT = env("NINJA_PAGINATION_MAX_LIMIT")
 
 # Malware protection
 CLAMAV_HOST = env("CLAMAV_HOST")
