@@ -699,6 +699,7 @@
           'properties': dict({
             'limit': dict({
               'default': 100,
+              'maximum': 1000,
               'minimum': 1,
               'title': 'Limit',
               'type': 'integer',
@@ -1235,6 +1236,7 @@
               'required': False,
               'schema': dict({
                 'default': 100,
+                'maximum': 1000,
                 'minimum': 1,
                 'title': 'Limit',
                 'type': 'integer',

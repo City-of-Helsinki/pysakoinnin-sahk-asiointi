@@ -74,6 +74,15 @@ def test_get_delivery_reports_response_shape(client):
 
 
 @pytest.mark.django_db
+def test_get_delivery_reports_limit_above_max_is_rejected(client):
+    ok = client.get("/api/v1/getDeliveryReports?limit=1000", **auth_headers())
+    too_many = client.get("/api/v1/getDeliveryReports?limit=1001", **auth_headers())
+
+    assert ok.status_code == 200
+    assert too_many.status_code == 422
+
+
+@pytest.mark.django_db
 def test_get_delivery_reports_unauthorized(client):
     response = client.get("/api/v1/getDeliveryReports")
 
