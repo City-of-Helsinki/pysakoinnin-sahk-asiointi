@@ -134,7 +134,7 @@ class Message(models.Model):
         suomifi_id, _ = client.send_electronic_message(
             title=self.subject,
             body=self.body_text,
-            body_format=BodyFormat.TEXT,
+            body_format=BodyFormat.MARKDOWN,
             recipient_id=ssn,
             external_id=str(self.external_id),
         )

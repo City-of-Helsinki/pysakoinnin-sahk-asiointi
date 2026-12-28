@@ -1,7 +1,7 @@
 {% load i18n %}
 {% if msg_body %}{% translate "Hello," %}
 
-{% translate "you have received a message in the Parking e-services:" %}
+{% blocktranslate with url=url %}you have received a message in the [Parking e-services]({{ url }}):{% endblocktranslate %}
 
 {{ msg_body|wordwrap:76 }}
 
