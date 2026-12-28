@@ -204,7 +204,7 @@
       
         <p>Hello,</p>
         <p>
-          you have received a message in the Parking e-services:
+          you have received a message in the <a href="https://pysakoinninasiointi.hel.fi">Parking e-services</a>:
           <br>
           Your claim for rectification has been received. You do not have to pay any potential fee before you have received a decision in the matter.
         </p>
@@ -223,7 +223,7 @@
       
       Hello,
       
-      you have received a message in the Parking e-services:
+      you have received a message in the [Parking e-services](https://pysakoinninasiointi.hel.fi):
       
       Your claim for rectification has been received. You do not have to pay any
       potential fee before you have received a decision in the matter.
@@ -249,7 +249,7 @@
       
         <p>Hei,</p>
         <p>
-          sinulle on saapunut viesti pysäköinnin sähköisestä asioinnista:
+          sinulle on saapunut viesti <a href="https://pysakoinninasiointi.hel.fi">Pysäköinnin sähköisestä asioinnista</a>:
           <br>
           Oikaisuvaatimuksesi on vastaanotettu. Mahdollista maksua ei tarvitse suorittaa ennen kuin olet saanut asiassa päätöksen.
         </p>
@@ -268,7 +268,7 @@
       
       Hei,
       
-      sinulle on saapunut viesti pysäköinnin sähköisestä asioinnista:
+      sinulle on saapunut viesti [Pysäköinnin sähköisestä asioinnista](https://pysakoinninasiointi.hel.fi):
       
       Oikaisuvaatimuksesi on vastaanotettu. Mahdollista maksua ei tarvitse
       suorittaa ennen kuin olet saanut asiassa päätöksen.
@@ -294,7 +294,7 @@
       
         <p>Hej,</p>
         <p>
-          du har fått ett meddelande i parkeringens e tjänst:
+          du har fått ett meddelande i <a href="https://pysakoinninasiointi.hel.fi">parkeringens e tjänst</a>:
           <br>
           Din begäran om omprövning har mottagits. Du behöver inte betala eventuell avgift innan du har fått ett beslut i ärendet.
         </p>
@@ -313,7 +313,7 @@
       
       Hej,
       
-      du har fått ett meddelande i parkeringens e tjänst:
+      du har fått ett meddelande i [parkeringens e tjänst](https://pysakoinninasiointi.hel.fi):
       
       Din begäran om omprövning har mottagits. Du behöver inte betala eventuell
       avgift innan du har fått ett beslut i ärendet.
@@ -339,7 +339,7 @@
       
         <p>Hello,</p>
         <p>
-          you have received a message in the Parking e-services:
+          you have received a message in the <a href="https://pysakoinninasiointi.hel.fi">Parking e-services</a>:
           <br>
           You have received a decision on your claim for rectification. You can read the decision by logging in to the Parking e services.
         </p>
@@ -358,7 +358,7 @@
       
       Hello,
       
-      you have received a message in the Parking e-services:
+      you have received a message in the [Parking e-services](https://pysakoinninasiointi.hel.fi):
       
       You have received a decision on your claim for rectification. You can read
       the decision by logging in to the Parking e services.
@@ -384,7 +384,7 @@
       
         <p>Hei,</p>
         <p>
-          sinulle on saapunut viesti pysäköinnin sähköisestä asioinnista:
+          sinulle on saapunut viesti <a href="https://pysakoinninasiointi.hel.fi">Pysäköinnin sähköisestä asioinnista</a>:
           <br>
           Olet saanut päätöksen tekemääsi oikaisuvaatimukseen. Pääset lukemaan päätöksen kirjautumalla Pysäköinnin asiointiin.
         </p>
@@ -403,7 +403,7 @@
       
       Hei,
       
-      sinulle on saapunut viesti pysäköinnin sähköisestä asioinnista:
+      sinulle on saapunut viesti [Pysäköinnin sähköisestä asioinnista](https://pysakoinninasiointi.hel.fi):
       
       Olet saanut päätöksen tekemääsi oikaisuvaatimukseen. Pääset lukemaan
       päätöksen kirjautumalla Pysäköinnin asiointiin.
@@ -429,7 +429,7 @@
       
         <p>Hej,</p>
         <p>
-          du har fått ett meddelande i parkeringens e tjänst:
+          du har fått ett meddelande i <a href="https://pysakoinninasiointi.hel.fi">parkeringens e tjänst</a>:
           <br>
           Du har fått ett beslut om din begäran om omprövning. Du kan läsa beslutet genom att logga in i parkeringens e tjänst.
         </p>
@@ -448,7 +448,7 @@
       
       Hej,
       
-      du har fått ett meddelande i parkeringens e tjänst:
+      du har fått ett meddelande i [parkeringens e tjänst](https://pysakoinninasiointi.hel.fi):
       
       Du har fått ett beslut om din begäran om omprövning. Du kan läsa beslutet
       genom att logga in i parkeringens e tjänst.

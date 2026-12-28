@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-12 09:25+0000\n"
+"POT-Creation-Date: 2026-12-23 12:59+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -37,6 +37,10 @@ msgstr "Luettu Suomi.fi viestinä"
 msgid "Failed"
 msgstr "Epäonnistunut"
 
+#: message_service/enums.py:18
+msgid "Other"
+msgstr "Muu"
+
 #: message_service/enums.py:19
 msgid "Due date extended"
 msgstr "Eräpäivän siirto"
@@ -61,9 +65,28 @@ msgstr "Tila: ratkaisu verkkopalvelussa"
 msgid "Status: resolved via mail"
 msgstr "Tila: ratkaisu postitse"
 
-#: message_service/models.py:163 message_service/models.py:190
+#: message_service/models.py:181
+msgid ""
+"Your claim for rectification has been received. You do not have to pay any "
+"potential fee before you have received a decision in the matter."
+msgstr ""
+"Oikaisuvaatimuksesi on vastaanotettu. Mahdollista maksua ei tarvitse "
+"suorittaa ennen kuin olet saanut asiassa päätöksen."
+
+#: message_service/models.py:189
+msgid ""
+"You have received a decision on your claim for rectification. You can read "
+"the decision by logging in to the Parking e services."
+msgstr ""
+"Olet saanut päätöksen tekemääsi oikaisuvaatimukseen. Pääset lukemaan "
+"päätöksen kirjautumalla Pysäköinnin asiointiin."
+
+#: message_service/models.py:197 message_service/models.py:233
+msgid "City of Helsinki"
+msgstr "Helsingin kaupunki"
+
 #: message_service/templates/message_service/due_date_extended_body.html:7
-#: message_service/templates/message_service/event_body.html:7
+#: message_service/templates/message_service/event_body.html:21
 msgid "New event in Parking e-service"
 msgstr "Uusi tapahtuma Pysäköinnin Asioinnissa"
 
@@ -72,23 +95,43 @@ msgstr "Uusi tapahtuma Pysäköinnin Asioinnissa"
 msgid "The due date has been postponed."
 msgstr "Eräpäivää siirretty."
 
-#: message_service/templates/message_service/event_body.html:9
+#: message_service/templates/message_service/event_body.html:8
 #: message_service/templates/message_service/event_body.txt:2
+msgid "Hello,"
+msgstr "Hei,"
+
+#: message_service/templates/message_service/event_body.html:10
+#, python-format
+msgid "you have received a message in the <a href=\"%(url)s\">Parking e-services</a>:"
+msgstr "sinulle on saapunut viesti <a href=\"%(url)s\">Pysäköinnin sähköisestä asioinnista</a>:"
+
+#: message_service/templates/message_service/event_body.html:15
+#: message_service/templates/message_service/event_body.txt:8
+msgid "Kind regards,"
+msgstr "Terveisin"
+
+#: message_service/templates/message_service/event_body.html:18
+#: message_service/templates/message_service/event_body.txt:10
+msgid "Parking Enforcement and Parking Services"
+msgstr "Pysäköinninvalvonta ja pysäköintipalvelut"
+
+#: message_service/templates/message_service/event_body.html:23
+#: message_service/templates/message_service/event_body.txt:11
 msgid "New event has arrived in the Parking e-service"
 msgstr "Pysäköinnin asiointiin on saapunut uusi tapahtuma"
 
-#: message_service/templates/message_service/event_body.html:9
-#: message_service/templates/message_service/event_body.txt:2
+#: message_service/templates/message_service/event_body.html:23
+#: message_service/templates/message_service/event_body.txt:11
 msgid "at"
 msgstr "klo"
 
-#: message_service/templates/message_service/event_body.html:11
-#: message_service/templates/message_service/event_body.txt:3
+#: message_service/templates/message_service/event_body.html:25
+#: message_service/templates/message_service/event_body.txt:12
 msgid "Sign in to parking e-services"
 msgstr "Kirjaudu pysäköinnin sähköiseen asiointiin"
 
-#: message_service/templates/message_service/event_body.html:14
-#: message_service/templates/message_service/event_body.txt:5
+#: message_service/templates/message_service/event_body.html:28
+#: message_service/templates/message_service/event_body.txt:14
 msgid ""
 "This is an automated message sent by the City of Helsinki parking control e-"
 "service."
@@ -96,83 +139,56 @@ msgstr ""
 "Tämä on automaattinen viesti jonka on lähettänyt Helsingin kaupungin "
 "pysäköinninvalvonnan sähköinen asiointipalvelu."
 
-#: message_service/templates/message_service/event_body.html:15
-#: message_service/templates/message_service/event_body.txt:6
+#: message_service/templates/message_service/event_body.html:29
+#: message_service/templates/message_service/event_body.txt:14
 msgid "Do not reply to this message."
 msgstr "Älä vastaa tähän viestiin."
 
-#: message_service/templates/message_service/event_body.html
-#: message_service/templates/message_service/event_body.txt
-msgid "Hello,"
-msgstr "Hei,"
+#: message_service/templates/message_service/event_body.txt:4
+#, python-format
+msgid "you have received a message in the [Parking e-services](%(url)s):"
+msgstr "sinulle on saapunut viesti [Pysäköinnin sähköisestä asioinnista](%(url)s):"
 
-#: message_service/templates/message_service/event_body.html
-#: message_service/templates/message_service/event_body.txt
-msgid "you have received a message in the Parking e-services:"
-msgstr "sinulle on saapunut viesti pysäköinnin sähköisestä asioinnista:"
-
-#: message_service/templates/message_service/event_body.html
-#: message_service/templates/message_service/event_body.txt
-msgid "Kind regards,"
-msgstr "Terveisin"
-
-#: message_service/templates/message_service/event_body.html
-#: message_service/templates/message_service/event_body.txt
-msgid "Parking Enforcement and Parking Services"
-msgstr "Pysäköinninvalvonta ja pysäköintipalvelut"
-
-#: message_service/models.py
-msgid "City of Helsinki"
-msgstr "Helsingin kaupunki"
-
-#: message_service/models.py
-msgid ""
-"Your claim for rectification has been received. You do not have to pay any "
-"potential fee before you have received a decision in the matter."
-msgstr ""
-"Oikaisuvaatimuksesi on vastaanotettu. Mahdollista maksua ei tarvitse "
-"suorittaa ennen kuin olet saanut asiassa päätöksen."
-
-#: message_service/models.py
-msgid ""
-"You have received a decision on your claim for rectification. You can read "
-"the decision by logging in to the Parking e services."
-msgstr ""
-"Olet saanut päätöksen tekemääsi oikaisuvaatimukseen. Pääset lukemaan "
-"päätöksen kirjautumalla Pysäköinnin asiointiin."
-
-#: message_service/utils.py:24
+#: message_service/utils.py:23
 msgid "Sent"
 msgstr "Lähetetty"
 
-#: message_service/utils.py:26
+#: message_service/utils.py:25
 msgid "Received"
 msgstr "Vastaanotettu"
 
-#: message_service/utils.py:28
+#: message_service/utils.py:27
 msgid "In process"
 msgstr "Käsittelyssä"
 
-#: message_service/utils.py:30
+#: message_service/utils.py:29
 msgid "Decision in e-services"
 msgstr "Päätös asioinnissa"
 
-#: message_service/utils.py:32
+#: message_service/utils.py:31
 msgid "Decision has been mailed"
 msgstr "Päätös postitettu"
 
-#: message_service/utils.py:35
-msgid "Other"
-msgstr "Muu"
+#: pysakoinnin_sahk_asiointi/admin.py:11
+msgid "Personal info"
+msgstr ""
 
-#: pysakoinnin_sahk_asiointi/settings.py:284
+#: pysakoinnin_sahk_asiointi/admin.py:13
+msgid "Permissions"
+msgstr ""
+
+#: pysakoinnin_sahk_asiointi/admin.py:25
+msgid "Other information"
+msgstr ""
+
+#: pysakoinnin_sahk_asiointi/settings.py:317
 msgid "Finnish"
 msgstr "suomi"
 
-#: pysakoinnin_sahk_asiointi/settings.py:285
+#: pysakoinnin_sahk_asiointi/settings.py:318
 msgid "Swedish"
 msgstr "ruotsi"
 
-#: pysakoinnin_sahk_asiointi/settings.py:286
+#: pysakoinnin_sahk_asiointi/settings.py:319
 msgid "English"
 msgstr "englanti"

@@ -7,7 +7,7 @@
 {% if msg_body %}
   <p>{% translate "Hello," %}</p>
   <p>
-    {% translate "you have received a message in the Parking e-services:" %}
+    {% blocktranslate with url=url %}you have received a message in the <a href="{{ url }}">Parking e-services</a>:{% endblocktranslate %}
     <br>
     {{ msg_body }}
   </p>
